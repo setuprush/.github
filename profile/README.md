@@ -5,5 +5,5 @@
 | | |
 |---|---|
 | [orderflow](https://github.com/setuprush/orderflow) | Order flow screener: footprint, CVD, liquidations, resting-liquidity heatmap |
-| [setup-rush-programs](https://github.com/maxmoneycash/setup-rush-programs) | On-chain programs (Solana devnet) |
-| [trading-game](https://github.com/maxmoneycash/trading-game) | Setup Rush on the TI-84 Plus CE and the LilyGo T-Deck |
+| [setup-rush-programs](https://github.com/setuprush/setup-rush-programs) | On-chain programs (Solana devnet) |
+| [trading-game](https://github.com/setuprush/trading-game) | Setup Rush on the TI-84 Plus CE and the LilyGo T-Deck |
