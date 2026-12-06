@@ -1,12 +1,6 @@
-<a href="https://setuprush.com"><img src="mark.png" width="72" alt="Setup Rush"></a>
-
-# Setup Rush
-
-Gamified trading on real market data.
-
 <a href="https://setuprush.com"><img src="play-the-chart.jpg" alt="Play the chart: a Setup Rush round on an iPhone, long +$618, beside its share card"></a>
 
-[setuprush.com](https://setuprush.com) · [Docs](https://setuprush.com/docs)
+[Play at setuprush.com](https://setuprush.com) · [Docs](https://setuprush.com/docs)
 
 | | |
 |---|---|
